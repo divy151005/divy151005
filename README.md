@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/banner.svg" alt="Divya Kumar Banner" width="100%" />
 
-<!--
-**divy151005/divy151005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  # Hi there, I'm Divya Kumar 👋
 
-Here are some ideas to get you started:
+  ### Software Developer · AI & Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p align="center">
+    Passionate about building intelligent systems, data-driven applications, and scalable software solutions.
+  </p>
+</div>
+
+---
+
+### 🛠 Tech Stack & Tools
+- **Languages:** Python, JavaScript, C++, SQL, HTML/CSS
+- **AI & Data Science:** PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy
+- **Web & Backend:** React, Node.js, FastAPI, Flask, REST APIs
+- **Tools & DevOps:** Git, GitHub, Docker, Linux
+
+---
+
+<div align="center"><sub>Curiosity in · better software out.</sub></div>
